@@ -72,14 +72,50 @@ Butn is an Australian embedded-finance company that funds business cashflow at t
 
 Everything profiled for Butn is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/butn/](https://apis.io/providers/butn/)** — or go straight to one of the APIs or properties below.
 
+### APIs (14)
+
+- [Butn Authentication API](https://apis.io/apis/butn/butn-authentication-api/) — The Authentication API from Butn, for authentication.
+- [Butn Bank Feed API](https://apis.io/apis/butn/butn-bank-feed-api/) — The Bank Feed API from Butn, for bank feed.
+- [Butn Debtor History Summary API](https://apis.io/apis/butn/butn-debtor-history-summary-api/) — The Debtor History Summary API from Butn, for debtor history summary.
+- [Butn End User Status - Callback/Webhook API](https://apis.io/apis/butn/butn-end-user-status-callback-webhook-api/) — The End User Status - Callback/Webhook API from Butn, for end user status - callback/webhook.
+- [Butn End User Status (GET) API](https://apis.io/apis/butn/butn-end-user-status-get-api/) — The End User Status (GET) API from Butn, for end user status (get).
+- [Butn End User Status (POST) API](https://apis.io/apis/butn/butn-end-user-status-post-api/) — The End User Status (POST) API from Butn, for end user status (post).
+- [Butn Payment Schedule API](https://apis.io/apis/butn/butn-payment-schedule-api/) — The Payment Schedule API from Butn, for payment schedule.
+- [Butn Register and Transact API](https://apis.io/apis/butn/butn-register-and-transact-api/) — The Register and Transact API from Butn, for register and transact.
+- [Butn Register API](https://apis.io/apis/butn/butn-register-api/) — The Register API from Butn, for register.
+- [Butn Transaction API](https://apis.io/apis/butn/butn-transaction-api/) — The Transaction API from Butn, for transaction.
+- [Butn Transaction Reconciled API](https://apis.io/apis/butn/butn-transaction-reconciled-api/) — The Transaction Reconciled API from Butn, for transaction reconciled.
+- [Butn Transaction Status API](https://apis.io/apis/butn/butn-transaction-status-api/) — The Transaction Status API from Butn, for transaction status.
+- [Butn Transaction Status - Callback/Webhook API](https://apis.io/apis/butn/butn-transaction-status-callback-webhook-api/) — The Transaction Status - Callback/Webhook API from Butn, for transaction status - callback/webhook.
+- [Butn User Inactive API](https://apis.io/apis/butn/butn-user-inactive-api/) — The User Inactive API from Butn, for user inactive.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Butn Agentic Access](https://apis.io/agentic-access/butn/butn-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Butn Context](https://apis.io/jsonld/butn/butn-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Butn API Rules](https://apis.io/rules/butn/butn-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Butn Authentication](https://apis.io/security/butn/butn-authentication/)
 - [Butn Domain Security](https://apis.io/security/butn/butn-domain-security/)
 
 ## Where to find this API
@@ -95,7 +131,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 12.6** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 14.4** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -104,7 +140,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 16.7 |
-| Access clarity | 27.6 |
+| Access clarity | 40.4 |
 
 **Agent readiness 0.0** — human-only
 
@@ -129,8 +165,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 12.5** — Payments
+**Regulatory alignment 7.1** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/butn/](https://apis.io/providers/butn/).
 
